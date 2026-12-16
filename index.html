@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Jak działa radar Polskie Szociki, jakie dane wykorzystuje w testach i jak skontaktować się z administratorem.">
+  <meta name="theme-color" content="#070708">
+  <title>Polskie Szociki · Polityka prywatności</title>
+  <link rel="alternate" hreflang="pl" href="index.html">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="icon" href="szocik.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body id="top">
+<a class="skip" href="#privacy">Przejdź do treści</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 36 32"><path fill="red" d="M8 3H33L28 29H3Z"/><path fill="white" d="M15 9L25 16L13 23Z"/></svg><span>Polskie <b>Szociki</b></span></a>
+    <nav aria-label="Nawigacja">
+      <a href="#about">O projekcie</a><a href="#privacy">Polityka prywatności</a><a href="#contact">Kontakt</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Język">
+      <a lang="pl" hreflang="pl" href="index.html" aria-label="PL — Polski" aria-current="page">PL</a>
+      <a lang="en" hreflang="en" href="en.html" aria-label="EN — English">EN</a>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero" id="about" tabindex="-1">
+    <div class="wrap">
+      <div class="intro">
+        <div class="eyebrow"><svg aria-hidden="true" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="14" cy="12" r="2" fill="currentColor"/><path d="M9 7Q5 12 9 17M19 7Q23 12 19 17M5 3Q-2 12 5 21M23 3Q30 12 23 21"/></svg>Twitch i Kick</div>
+        <h1>Radar polskich <span>transmisji</span></h1>
+        <p>Polskie Szociki to prywatne narzędzie do sprawdzania, które kanały nadają po polsku. Radar jest w fazie testów. Nie nagrywa transmisji ani nie czyta czatu.</p>
+        <a class="action" href="#privacy">Polityka prywatności<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+      </div>
+      <div class="art"><div class="rings"></div><i></i><img alt="Szocik, uśmiechnięty telewizor w słuchawkach. Logo Polskich Szocików." src="szocik.png" width="1254" height="1254"></div>
+    </div>
+  </section>
+  <section id="privacy" tabindex="-1" class="wrap policy">
+    <div class="meta"><time datetime="2026-12-16">16 grudnia 2026</time></div>
+    <h2>Polityka prywatności</h2>
+    <div class="columns">
+      <aside aria-label="Spis treści">
+        <ol>
+          <li><a href="#contact">Administrator i kontakt</a></li>
+          <li><a href="#radar">Jak działa radar</a></li>
+          <li><a href="#data">Dane i ich źródła</a></li>
+          <li><a href="#purposes">Cele i podstawy prawne</a></li>
+          <li><a href="#site">Strona i pliki cookies</a></li>
+          <li><a href="#sharing">Odbiorcy i transfery</a></li>
+          <li><a href="#retention">Czas przechowywania</a></li>
+          <li><a href="#rights">Twoje prawa</a></li>
+        </ol>
+      </aside>
+      <article aria-label="Polityka prywatności">
+        <section id="contact" tabindex="-1">
+          <h3>Administrator i kontakt</h3>
+          <p>Administratorem danych jest <strong>Michał Zalech</strong>, osoba fizyczna prowadząca projekt Polskie Szociki w Polsce. Nie wyznaczono inspektora ochrony danych.</p>
+          <p>Pytania, sprzeciwy, wnioski o pominięcie kanału i żądania usunięcia danych kieruj na <a href="mailto:polskieszociki@gmail.com">polskieszociki@gmail.com</a>. W sprawie transmisji wystarczy na początek nazwa platformy i kanału oraz przybliżony czas. Nie wysyłaj haseł, kodów logowania ani dokumentów tożsamości.</p>
+          <p>Polskie Szociki to prywatny prototyp. Zarabianie na projekcie jest planem na przyszłość. Ta strona służy wyłącznie do przekazywania informacji. Nie oferuje kont, zakupów ani dostępu do panelu. Polskie Szociki to niezależny projekt, którego nie prowadzą ani nie sponsorują Twitch i Kick.</p>
+        </section>
+        <section id="radar" tabindex="-1">
+          <h3>Jak działa radar</h3>
+          <p><strong>Testy lokalne.</strong> Wersja demonstracyjna działa na fikcyjnych danych. Samo otwarcie tej strony nie uruchamia radaru i nie łączy przeglądarki z Twitchem ani Kickiem.</p>
+          <p><strong>Tryb z danymi platform.</strong> Po uruchomieniu przez administratora 30-minutowej próby radar korzysta z oficjalnych API Twitcha i Kicka. Sprawdza publiczne transmisje oznaczone jako polskojęzyczne, niezależnie od liczby widzów. Wykrywa pojawienie się i zniknięcie transmisji z listy. Zniknięcie nie zawsze oznacza koniec transmisji. Może pomijać kanały lub reagować z opóźnieniem.</p>
+          <p>Radar służy do sprawdzania, czy można znaleźć także mniej oglądane kanały i jak szybko wykrywane są zmiany. Oznaczenie języka nie określa narodowości twórcy. Tylko administrator widzi wyniki na swoim komputerze. Strona nie wyświetla listy kanałów ani statystyk twórców.</p>
+        </section>
+        <section id="data" tabindex="-1">
+          <h3>Dane i ich źródła</h3>
+          <p><strong>Twórcy.</strong> Dane pochodzą z publicznych informacji udostępnianych przez platformy, a nie bezpośrednio od twórców. Nazwa kanału, identyfikatory i tytuł mogą pozwolić na rozpoznanie osoby.</p>
+          <ul><li>Nazwa i identyfikator kanału, platforma i identyfikator transmisji.</li><li>Tytuł, kategoria, język, godzina rozpoczęcia oraz liczba widzów.</li><li>Czas zaobserwowania transmisji i zmiany jej statusu ustalone przez radar.</li></ul>
+          <p>API może zwrócić dodatkowe pola, których radar nie wykorzystuje ani nie zapisuje. Radar nie pobiera nagrań, treści czatu, list widzów ani adresów e-mail twórców. Liczba widzów to wartość zbiorcza.</p>
+          <p><strong>Kontakt.</strong> Jeśli napiszesz, administrator otrzyma Twój adres e-mail, nazwę nadawcy, treść wiadomości i przesłane załączniki. Podanie danych jest dobrowolne. Bez adresu zwrotnego lub informacji o sprawie udzielenie odpowiedzi może być niemożliwe.</p>
+          <p><strong>Wykluczenie kanału.</strong> Po weryfikacji żądania administrator zapisuje w zaszyfrowanej liście dla danej platformy tylko numeryczny identyfikator kanału. Identyfikator do trwałego wykluczenia pochodzi od zgłaszającego. Na liście nie ma nazwy, e-maila ani uzasadnienia. Platforma może nadal przesłać kanał w zbiorczej odpowiedzi. Radar porównuje identyfikator i pomija taki kanał, zanim doda go do listy wyników lub statystyk. Zmiana pseudonimu przy zachowaniu tego samego ID nie znosi wykluczenia.</p>
+        </section>
+        <section id="purposes" tabindex="-1">
+          <h3>Cele i podstawy prawne</h3>
+          <p><strong>Testy radaru.</strong> Prawnie uzasadnionym interesem administratora jest sprawdzenie poprawności i szybkości wyszukiwania publicznych transmisji w rozwijanym narzędziu (art. 6 ust. 1 lit. f RODO). Identyfikatory pomagają odróżniać kanały i kolejne transmisje tego samego twórcy. Dane nie służą do kierowania reklam ani oceny osoby.</p>
+          <p><strong>Strona i kontakt.</strong> Udostępnienie informacji, zapewnienie bezpieczeństwa strony, odpowiadanie na zwykłe wiadomości oraz ustalenie, dochodzenie lub obrona roszczeń to prawnie uzasadnione interesy administratora (art. 6 ust. 1 lit. f RODO). Obsługa żądań wynikających z RODO i wykazanie ich realizacji służą wykonaniu obowiązków prawnych (art. 6 ust. 1 lit. c w związku z art. 5 ust. 2 i art. 12–22 RODO).</p>
+          <p><strong>Zapobieganie ponownemu dodaniu.</strong> Realizacja prawnie skutecznego sprzeciwu lub ograniczenia wynika z art. 6 ust. 1 lit. c w związku z art. 18 lub 21 RODO. Przy dobrowolnym pominięciu kanału podstawą jest uzasadniony interes administratora i twórcy w respektowaniu zgłoszenia przy kolejnych odczytach (art. 6 ust. 1 lit. f RODO). Bez identyfikatora nie można trwale rozpoznać kanału po zmianie nazwy.</p>
+          <p>Administrator nie profiluje osób i nie podejmuje wobec nich decyzji opartych wyłącznie na automatycznym przetwarzaniu, które wywołują skutki prawne lub podobnie istotnie na nie wpływają.</p>
+        </section>
+        <section id="site" tabindex="-1">
+          <h3>Strona i pliki cookies</h3>
+          <p>Strona nie ustawia własnych plików cookies. Nie ma reklam, analityki odwiedzin, pikseli śledzących ani osadzonych odtwarzaczy. Grafika i style pochodzą z tej samej strony. Wybór języka otwiera drugą wersję strony bez zapisywania preferencji.</p>
+          <p>Hosting zapewnia GitHub Pages. W celu dostarczenia strony serwer otrzymuje dane techniczne zapytania. GitHub zapisuje adres IP odwiedzającego dla celów bezpieczeństwa. Administrator nie prowadzi własnego rejestru odwiedzin. GitHub określa czas przechowywania swoich logów zgodnie z własnymi zasadami.</p>
+        </section>
+        <section id="sharing" tabindex="-1">
+          <h3>Odbiorcy i transfery</h3>
+          <p>GitHub obsługuje stronę, a Google (Gmail) korespondencję. Podczas testu odpowiednia platforma otrzymuje żądania API z komputera administratora, w tym jego adres IP, filtr języka i ewentualny znacznik kolejnej strony. Radar nie przesyła identyfikatorów kanałów w celu sprawdzenia ich statusu. Dane kanałów nie trafiają z panelu do GitHub Pages. Administrator nie sprzedaje danych i nie udostępnia listy kanałów osobom trzecim. Może przekazać niezbędne dane organom, jeżeli wymaga tego prawo.</p>
+          <p><strong>Przetwarzanie poza EOG.</strong> GitHub i Google opisują transfery m.in. do USA, z wykorzystaniem decyzji o odpowiednim poziomie ochrony w zakresie objętym certyfikacją UE–USA lub standardowych klauzul umownych. Twitch Interactive, Inc. wskazuje na przetwarzanie m.in. w USA. Kick Streaming Pty Ltd z Australii wskazuje m.in. USA oraz decyzje o odpowiednim poziomie ochrony lub zabezpieczenia, takie jak klauzule umowne.</p>
+          <p>Dostawcy samodzielnie określają cele i sposoby przetwarzania danych w zakresie własnych usług, np. bezpieczeństwa kont. Ich ogólne deklaracje nie przesądzają o podstawie konkretnego przekazania. O informacje o zabezpieczeniach i ich kopię można poprosić pod adresem <a href="mailto:polskieszociki@gmail.com">polskieszociki@gmail.com</a>. Więcej informacji znajdziesz na stronach usługodawców – <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>, <a href="https://policies.google.com/privacy/frameworks?hl=pl">Google</a>, <a href="https://www.twitch.tv/p/pl-pl/legal/privacy-notice/">Twitch</a> i <a href="https://kick.com/privacy-policy">Kick</a>.</p>
+        </section>
+        <section id="retention" tabindex="-1">
+          <h3>Czas przechowywania</h3>
+          <p><strong>Transmisje.</strong> Lista i identyfikatory są przetwarzane w pamięci na czas próby, zwykle 30 minut, do zakończenia bieżącego odczytu. Po zakończeniu program czyści listę. W razie żądania usunięcia przez uprawnioną osobę lub platformę administrator przerywa przetwarzanie objętych nim danych i usuwa je, chyba że prawo nakazuje ich zachowanie.</p>
+          <p><strong>Pomiary.</strong> Panel przechowuje zbiorcze liczby kanałów, transmisji i zmian oraz wyniki techniczne tylko w pamięci, bez nazw, identyfikatorów i tytułów. Wynik znika po zamknięciu panelu, rozpoczęciu kolejnej próby tej samej platformy lub po 24 godzinach od startu próby, zależnie od tego, co nastąpi wcześniej. Po uśpieniu panel sprawdza termin przy wznowieniu. Nie zapisuje plików pomiarowych.</p>
+          <p><strong>Wykluczenia.</strong> Identyfikator jest przechowywany tylko tak długo, jak długo jest potrzebny, by nie dodawać kanału ponownie. Administrator sprawdza potrzebę przechowywania co najmniej raz w roku i przy zmianie okoliczności. Usuwa wpis po potwierdzonym cofnięciu prośby, o ile nie ma innej podstawy, po trwałym usunięciu kanału lub po zakończeniu korzystania z danej platformy. Możesz poprosić o sprawdzenie lub cofnięcie wykluczenia przez e-mail.</p>
+          <p><strong>Wiadomości.</strong> Administrator usuwa zwykłą korespondencję wraz z kopiami z kosza do 90 dni od zamknięcia sprawy. Niezbędne dowody realizacji obowiązków lub dokumenty dotyczące roszczeń zachowuje tylko przez wymagany prawem okres lub do przedawnienia roszczeń, a przy trwającym sporze do jego zakończenia.</p>
+        </section>
+        <section id="rights" tabindex="-1">
+          <h3>Twoje prawa</h3>
+          <p class="notice"><strong>Prawo do sprzeciwu.</strong> Z przyczyn związanych z Twoją szczególną sytuacją możesz w każdej chwili sprzeciwić się przetwarzaniu opartemu na uzasadnionym interesie. Napisz na <a href="mailto:polskieszociki@gmail.com">polskieszociki@gmail.com</a>. Administrator zaprzestanie przetwarzania, chyba że wykaże ważne, nadrzędne podstawy lub potrzebę ustalenia, dochodzenia lub obrony roszczeń.</p>
+          <p>Możesz poprosić o dostęp do swoich danych i ich kopię, sprostowanie, usunięcie lub ograniczenie przetwarzania. Uprawnienia zależą od warunków określonych w RODO. Prawo do przenoszenia danych dotyczy automatycznego przetwarzania na podstawie zgody lub umowy. Opisane tu operacje nie opierają się na tych podstawach.</p>
+          <p>Jeżeli potwierdzenie tożsamości jest niezbędne, administrator poprosi tylko o potrzebne informacje. Odpowie bez zbędnej zwłoki, najpóźniej w ciągu miesiąca. W razie potrzeby może przedłużyć ten termin o dwa miesiące ze względu na liczbę lub złożoność żądań. Poinformuje Cię o przyczynie w pierwszym miesiącu.</p>
+          <p>Możesz złożyć skargę do <a href="https://uodo.gov.pl/pl/493/155">Prezesa Urzędu Ochrony Danych Osobowych</a> lub innego właściwego organu nadzorczego, w szczególności w miejscu zwykłego pobytu, pracy lub domniemanego naruszenia.</p>
+        </section>
+      </article>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><strong>Polskie Szociki</strong><a href="en.html#privacy" lang="en">Privacy policy (EN)</a><a href="#top">Wróć na górę <span aria-hidden="true">↑</span></a></div></footer>
+</body>
+</html>
